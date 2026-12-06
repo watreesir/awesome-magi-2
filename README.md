@@ -36,14 +36,11 @@ Sources: [Sand.ai blog](https://sand.ai/blog/magi-2), [Higgsfield announcement](
 
 No GPU needed. All of these run in a desktop or phone browser.
 
-- [Magi2 AI Video](https://magi2aivideo.app/): browser studio for 4 to 30 s clips with sound. You get 80 free credits on Google sign-in, enough for one 5 s clip, with no credit card. After that, one-time credit packs start at $9.90; there's no subscription.
+- [Magi2 AI Video](https://magi2aivideo.app/): browser studio for 4 to 30 s clips with sound. You get 80 free credits on Google sign-in, enough for one 5 s clip, with no credit card. After that, plans start at $8.3 a month billed yearly, or you can buy one-time credit packs.
   - [Text to video](https://magi2aivideo.app/magi-2-text-to-video): turn a written prompt into a 1080p clip with sound.
   - [Image to video](https://magi2aivideo.app/magi-2-image-to-video): animate a still image, with an optional last frame.
   - [Reference to video](https://magi2aivideo.app/magi-2-reference-to-video): up to 10 images, 5 video clips and 5 audio clips per shot.
 - [Higgsfield](https://higgsfield.ai/magi-2-intro): Sand.ai's launch partner. A multi-model platform with a web app and an API; MAGI-2 costs 2.5 credits per second there.
-- [Magi2 Studio](https://magi2.studio/): dedicated generator with 90 free credits for new Gmail accounts and packs from $5.
-- [Magi2.one](https://magi2.one/): dedicated generator with no free credits and one-time packs from $4.99.
-- [Magie2](https://magie2.com/): web studio with 12 welcome credits (one 4 s clip), no card; plans start at $29.90/month.
 
 ## Prompt templates
 
@@ -157,7 +154,7 @@ If you don't have a multi-GPU server, use one of the [online sites](#try-magi-2-
 ## FAQ
 
 **Is MAGI-2 free?**
-The hosted model is paid per second, but some sites give a free first clip. At the time of writing, [Magi2 AI Video](https://magi2aivideo.app/magi-2-free-credits) gives 80 credits (one 5 s clip), Magi2 Studio gives 90 credits to Gmail accounts, and Magie2 gives 12 credits (one 4 s clip). Magi2.one has no free credits.
+The hosted model is paid per second. At the time of writing, [Magi2 AI Video](https://magi2aivideo.app/magi-2-free-credits) gives 80 free credits (one 5 s clip) with no card; Higgsfield lists MAGI-2 at $0.08 per second.
 
 **Is MAGI-2 open source?**
 Only MAGI-2 Preview, under Apache 2.0, and it needs 8 Hopper GPUs. The full MAGI-2 has no public weights yet.
